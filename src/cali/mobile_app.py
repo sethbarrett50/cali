@@ -73,13 +73,13 @@ class CaliWorkoutApp(App):
         )
 
         self.start_pause_button = Button(text='Start')
-        self.start_pause_button.bind(on_press=self.toggle_timer)
+        self.start_pause_button.bind(on_press=self.toggle_timer)  # pyright: ignore[reportAttributeAccessIssue]
 
         self.skip_button = Button(text='Skip')
-        self.skip_button.bind(on_press=self.skip_step)
+        self.skip_button.bind(on_press=self.skip_step)  # pyright: ignore[reportAttributeAccessIssue]
 
         self.reset_button = Button(text='Reset')
-        self.reset_button.bind(on_press=self.reset_workout)
+        self.reset_button.bind(on_press=self.reset_workout)  # pyright: ignore[reportAttributeAccessIssue]
 
         controls.add_widget(self.start_pause_button)
         controls.add_widget(self.skip_button)

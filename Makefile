@@ -73,7 +73,7 @@ android.check: java.check ## Check Android/Kivy build prerequisites
 	$(UV) run buildozer --version
 
 android.debug: android.check ## Build Android debug APK with Buildozer
-	$(UV) run buildozer android debug
+	PKG_CONFIG=/bin/false CCACHE_DISABLE=1 $(UV) run buildozer android debug
 
 android.clean: ## Clean Buildozer Android build artifacts
 	rm -rf .buildozer/android/platform/build-*
